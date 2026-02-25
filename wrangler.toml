@@ -1,4 +1,4 @@
-name = "chatjimmy2api"
+name = "cj2api"
 main = "src/worker.js"
 compatibility_date = "2026-02-24"
 
